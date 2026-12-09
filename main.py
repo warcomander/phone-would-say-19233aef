@@ -2,6 +2,7 @@
 """Best Friend, Face-First.
 
 The funniest thing your phone would say, in the phone's own voice, in one line.
+The voice is the phone's own: loyal, a little bruised, and still joking.
 Writes the line to entry.txt (and prints it) deterministically.
 """
 
