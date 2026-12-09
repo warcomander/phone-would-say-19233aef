@@ -6,7 +6,8 @@ then drops it face-first on concrete to see if it still loves him. The
 phone does not complain about its battery or its screen time; it reframes
 being dropped as a toxic relationship test. It is written exactly as-is,
 one line, one sentence, no trailing newline, so the bytes are identical on
-every run.
+every run. The punchline lands on the final two words, which is why the
+line never needs a second sentence to explain itself.
 
 The script is deliberately boring: it checks the line against the
 competition's gate (1 to 199 characters, one line, one sentence, not
